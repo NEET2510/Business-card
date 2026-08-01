@@ -1,0 +1,73 @@
+body {
+    margin: 20px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.avatar {
+    width: 150px;
+    /* Bonus stretch goal: Makes the image a perfect circle! */
+    border-radius: 50%; 
+}
+
+.card {
+    width: 400px;
+    margin: 0 auto;
+    padding: 20px;
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+    
+    /* Color Palette */
+    background: #0f172a;       
+    color: #f8fafc;            
+    border-bottom: 6px solid #3b82f6; 
+
+    /* STRETCH GOAL 1: Border Radius (Rounded corners) */
+    border-radius: 10px;
+
+    /* STRETCH GOAL 2: Shadows */
+    /* Values: X-offset, Y-offset, Blur amount, Color (black with 30% opacity) */
+    box-shadow: 0px 8px 15px rgba(0, 0, 0, 0.3);
+
+    /* This tells the browser to make the hover effect smooth (taking 0.3 seconds) */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+    /* STRETCH GOAL 4: Animations */
+    /* Tells the card to use the 'slideIn' animation we created below over 1 second */
+    animation: slideIn 1s ease-out;
+}
+
+/* STRETCH GOAL 3: Hover Effects */
+/* The :hover word tells CSS to only apply these styles when the mouse is over the card */
+.card:hover {
+    /* Moves the card 10 pixels UP on the Y-axis */
+    transform: translateY(-10px);
+    /* Makes the shadow bigger and darker so it looks like it's floating towards you */
+    box-shadow: 0px 15px 25px rgba(0, 0, 0, 0.5);
+}
+
+.border-blue {
+    /* (You can remove this from your HTML eventually if you don't want the dotted lines anymore!) */
+    border: 1px dotted blue;
+}
+
+/* HOW ANIMATIONS WORK:
+   @keyframes lets you build an animation step-by-step. 
+   'from' is how it starts, 'to' is how it finishes.
+*/
+@keyframes slideIn {
+    from {
+        opacity: 0; /* Starts completely invisible */
+        transform: translateY(30px); /* Starts 30 pixels lower than normal */
+    }
+    to {
+        opacity: 1; /* Ends fully visible */
+        transform: translateY(0); /* Ends in its normal, resting position */
+    }
+}
+
+/*
+Final challenge:
+Download the code to your local computer and place it
+in a folder called "business-card"
+*/
